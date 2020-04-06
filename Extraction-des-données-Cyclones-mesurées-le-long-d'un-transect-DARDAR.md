@@ -13,6 +13,8 @@ Pour chaque trajectoire cyclonique BestTrack, on extrait de chaque transect tous
 Si de tels points existent, alors ils sont situés temporellement entre deux points consécutifs de la trajectoire cyclone, car les mesures cycloniques sont effectuées toutes les 6 heures.
 Le point transect au temps _t_ ne correspondant pas forcément exactement à un des 2 points cycloniques aux temps _t0_ et _t1_ qui l'encadrent temporellement, on détermine les valeurs cycloniques qui seraient observées au temps _t_ par interpolation temporelle entre _t0_ et _t1_.
 
+![schéma interpolation Dardar](http://178.238.226.138/dardar/dardar_principes.png)
+
 **RESULTATS**
 
 Les résultats sont archivées dans la table décrite ici:
